@@ -1,0 +1,118 @@
+{
+  "name": "Immobiliare",
+  "dataColors": [
+    "#FF3029",
+    "#2D2D2D",
+    "#27AE60",
+    "#E74C3C",
+    "#3498DB",
+    "#F39C12",
+    "#8E44AD",
+    "#95A5A6"
+  ],
+  "background": "#F5F5F5",
+  "foreground": "#1A1A1A",
+  "tableAccent": "#FF3029",
+  "visualStyles": {
+    "card": {
+      "*": {
+        "calloutValue": [{
+          "color": { "solid": { "color": "#FF3029" } }
+        }],
+        "label": [{
+          "color": { "solid": { "color": "#2D2D2D" } }
+        }]
+      }
+    },
+    "barChart": {
+      "*": {
+        "dataPoint": [{ "fill": { "solid": { "color": "#FF3029" } } }],
+        "categoryAxis": [{
+          "labelColor": { "solid": { "color": "#2D2D2D" } }
+        }],
+        "valueAxis": [{
+          "labelColor": { "solid": { "color": "#2D2D2D" } }
+        }]
+      }
+    },
+    "columnChart": {
+      "*": {
+        "dataPoint": [{ "fill": { "solid": { "color": "#FF3029" } } }],
+        "categoryAxis": [{
+          "labelColor": { "solid": { "color": "#2D2D2D" } }
+        }],
+        "valueAxis": [{
+          "labelColor": { "solid": { "color": "#2D2D2D" } }
+        }]
+      }
+    },
+    "lineChart": {
+      "*": {
+        "dataPoint": [{ "fill": { "solid": { "color": "#FF3029" } } }]
+      }
+    },
+    "donutChart": {
+      "*": {
+        "dataPoint": [{ "fill": { "solid": { "color": "#FF3029" } } }]
+      }
+    },
+    "treemap": {
+      "*": {
+        "dataPoint": [{ "fill": { "solid": { "color": "#FF3029" } } }]
+      }
+    },
+    "scatterChart": {
+      "*": {
+        "dataPoint": [{ "fill": { "solid": { "color": "#FF3029" } } }]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "columnHeaders": [{
+          "backColor": { "solid": { "color": "#FF3029" } },
+          "fontColor": { "solid": { "color": "#FFFFFF" } }
+        }],
+        "values": [{
+          "fontColor": { "solid": { "color": "#1A1A1A" } }
+        }]
+      }
+    },
+    "slicer": {
+      "*": {
+        "data": [{
+          "fontColor": { "solid": { "color": "#1A1A1A" } }
+        }],
+        "header": [{
+          "fontColor": { "solid": { "color": "#FF3029" } }
+        }]
+      }
+    },
+    "gauge": {
+      "*": {
+        "dataPoint": [{ "fill": { "solid": { "color": "#FF3029" } } }]
+      }
+    }
+  },
+  "textClasses": {
+    "callout": {
+      "fontSize": 28,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#FF3029"
+    },
+    "title": {
+      "fontSize": 16,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1A1A1A"
+    },
+    "header": {
+      "fontSize": 12,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#2D2D2D"
+    },
+    "label": {
+      "fontSize": 10,
+      "fontFace": "Segoe UI",
+      "color": "#2D2D2D"
+    }
+  }
+}

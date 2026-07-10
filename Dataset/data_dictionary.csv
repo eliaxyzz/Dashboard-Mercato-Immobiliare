@@ -1,0 +1,18 @@
+Nome Colonna,Descrizione,Tipo Dato,Note
+ID_Annuncio,Identificativo univoco dell'annuncio,Stringa,Chiave primaria usata per i duplicati e il Drill-through
+Titolo,Titolo principale dell'annuncio,Stringa,
+Descrizione,Testo integrale dell'annuncio,Stringa,Ottimo per analisi semantica o keyword
+Tipologia,Categoria immobiliare (es. Appartamento o Villa),Stringa,
+Prezzo_EUR,Prezzo di vendita richiesto in Euro,Numerico,
+Superficie_mq,Superficie totale espressa in metri quadrati,Numerico,
+Locali,Numero totale di locali,Stringa,
+Bagni,Numero di bagni,Stringa,
+Piano,Piano in cui si trova l'immobile,Stringa,
+Ascensore,Presenza o meno dell'ascensore,Stringa,
+Condizione,Stato conservativo dell'immobile,Stringa,
+Città,Provincia o città di riferimento,Stringa,
+Comune,Comune specifico dove si trova l'immobile,Stringa,
+Data_Pubblicazione,Data e ora in cui l'annuncio è stato pubblicato,Data/Ora,
+URL_Immagine,Link diretto all'immagine di copertina,URL,Impostare come 'URL immagine' in Power BI
+URL_Annuncio,Link diretto alla pagina dell'annuncio originale,URL,Impostare come 'URL Web' in Power BI
+Inserzionista,Nome dell'agenzia o del privato,Stringa,
