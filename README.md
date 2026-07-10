@@ -6,7 +6,7 @@
 
 Un progetto end-to-end di Data Analytics e Business Intelligence che estrae, elabora e visualizza i dati del mercato immobiliare residenziale (Appartamenti e Ville). La pipeline automatizzata raccoglie i dati, li pulisce per filtrare gli outlier e li modella in Power BI per un'analisi esplorativa interattiva e granulare.
 
-![Overview Mercato](Asset/copertina.png)
+![Copertina](Asset/Copertina.png)
 
 > **Nota sull'Anonimizzazione**
 > Per motivi di privacy, rispetto del copyright e Termini di Servizio, il dataset originale è stato **completamente anonimizzato**. I prezzi e le superfici hanno subito una perturbazione statistica (+/- 10%), i riferimenti diretti alle agenzie sono stati oscurati, le descrizioni sono state sostituite con placeholder e le immagini degli immobili sono generate casualmente tramite *Lorem Picsum*. La distribuzione statistica e le relazioni del modello dati rimangono tuttavia intatte e coerenti per dimostrare le logiche di calcolo.
